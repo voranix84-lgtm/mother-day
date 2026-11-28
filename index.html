@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f8eee8">
+    <title>Moment For Mom | روز مادر مبارک</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="scene" id="scene">
+
+        <!-- Background -->
+        <div class="background-photo"></div>
+        <div class="background-overlay"></div>
+
+        <!-- Floating petals -->
+        <div class="petals" id="petals"></div>
+
+        <!-- Intro -->
+        <section class="intro" id="intro">
+
+            <div class="intro-caption">
+                <span class="small-line"></span>
+                <span>یک هدیه از ته قلب</span>
+                <span class="small-line"></span>
+            </div>
+
+            <h1>
+                برای عزیزترین<br>
+                <span>آدم زندگیم...</span>
+            </h1>
+
+            <p>یه سورپرایز کوچیک دارم برات</p>
+
+            <button class="start-button" id="startButton">
+                <span>دیدن هدیه</span>
+                <span class="button-arrow">←</span>
+            </button>
+
+            <div class="bottom-note">MADE WITH LOVE</div>
+
+        </section>
+
+
+        <!-- Envelope -->
+        <section class="envelope-scene hidden" id="envelopeScene">
+
+            <div class="envelope-heading">
+                <span>یک نامه مخصوص تو</span>
+                <h2>یک نامه کوچک، با دنیایی از عشق برای تو...</h2>
+            </div>
+
+            <div class="envelope-wrapper" id="envelopeWrapper">
+
+                <div class="envelope">
+
+                    <div class="envelope-back"></div>
+
+                    <div class="letter-preview">
+                        <div class="preview-content">
+                            <span class="preview-small">DEAR MOM</span>
+                            <h3>مامان عزیزم...</h3>
+                            <p>این نامه فقط برای توئه.</p>
+                        </div>
+                    </div>
+
+                    <div class="envelope-front"></div>
+
+                    <div class="envelope-flap"></div>
+
+                    <div class="wax-seal">
+                        <span>♥</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <p class="envelope-hint">برای باز کردن نامه لمس کن</p>
+
+        </section>
+
+
+        <!-- Letter -->
+        <section class="letter-scene hidden" id="letterScene">
+
+            <div class="letter-paper" id="letterPaper">
+
+                <div class="paper-decoration top-decoration">
+                    ✿
+                </div>
+
+                <div class="letter-label">A LETTER FOR YOU</div>
+
+                <h2>مامان عزیزم...</h2>
+
+                <div class="letter-divider">
+                    <span></span>
+                    <i>♥</i>
+                    <span></span>
+                </div>
+
+                <div class="letter-text" id="letterText"></div>
+
+                <div class="letter-signature hidden" id="signature">
+                    <span>با تمام عشق دنیا،</span>
+                    <strong>فرزندت ❤️</strong>
+                </div>
+
+                <div class="paper-decoration bottom-decoration">
+                    ✿
+                </div>
+
+            </div>
+
+            <div class="music-control hidden" id="musicControl">
+                <button id="musicButton" aria-label="پخش یا توقف موسیقی">
+                    <span id="musicIcon">♫</span>
+                </button>
+                <span id="musicStatus">موسیقی مخصوص تو</span>
+            </div>
+
+            <audio id="backgroundMusic" loop>
+                <source src="assets/music.mp3" type="audio/mpeg">
+            </audio>
+
+        </section>
+
+        <!-- Final -->
+        <div class="final-message hidden" id="finalMessage">
+            <div class="final-flower">🌷</div>
+            <h2>روزت مبارک مامان</h2>
+            <p>قشنگ‌ترین اتفاق زندگی من، داشتن توئه.</p>
+            <span>LOVE YOU FOREVER</span>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
